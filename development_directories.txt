@@ -1,0 +1,48 @@
+bot@raspberrypi:~ $ ls -la /mnt/old-pi/home/pi/
+total 87804
+drwxr-xr-x 8 bot  bot      4096 Oct 25  2020 .
+drwxr-xr-x 3 root root     4096 Sep 26  2019 ..
+-rwxrwxrwx 1 bot  bot  44226239 Jul 26  2020 000417-FTM
+-rwxr-xr-x 1 bot  bot   2061242 Jan 17  2020 000618-FTH
+-rwxr-xr-x 1 bot  bot  42076872 Feb 10  2020 001617-ITM
+-rwxr-xr-x 1 root root  1433052 Oct 28  2019 AnalogCylinderTest
+-rw------- 1 bot  bot      7917 Jul 26  2020 .bash_history
+-rw-r--r-- 1 bot  bot       220 Sep 26  2019 .bash_logout
+-rw-r--r-- 1 root root     4773 Feb  5  2020 .bashrc
+-rw-r--r-- 1 root root     3610 Feb  5  2020 .bashrcFTH
+drwx------ 3 bot  bot      4096 Dec 27  2019 .config
+-rw-r--r-- 1 root root     2926 Oct 25  2020 config.ini
+-rw-r--r-- 1 root root       89 Oct 25  2020 config.ini.lock
+-rw-r--r-- 1 root root      514 May  8  2020 config.ini.WHDZoK
+drwx------ 3 bot  bot      4096 Sep 26  2019 .gnupg
+drwxr-xr-x 3 bot  bot      4096 Oct 28  2019 .local
+-rw-r--r-- 1 bot  bot      1952 Dec 31  2019 logfile.txt
+drwxr-xr-x 3 bot  bot      4096 Oct 28  2019 pigpio
+-rw-r--r-- 1 bot  bot       807 Sep 26  2019 .profile
+-rw-r--r-- 1 root root      269 Jun 13  2020 programs.csv
+-rw-r--r-- 1 root root    12288 Oct 23  2020 references.db
+drwx------ 2 bot  bot      4096 Apr  7  2020 .ssh
+drwxr-xr-x 2 root root     4096 May  8  2020 usb
+-rw-r--r-- 1 bot  bot       209 Oct 28  2019 .wget-hsts
+-rw------- 1 bot  bot       196 Jul 26  2020 .Xauthority
+bot@raspberrypi:~ $ ls -la /mnt/old-pi/opt/
+total 16
+drwxr-xr-x  4 root root 4096 Oct 28  2019 .
+drwxr-xr-x 23 root root 4096 Feb 19  2020 ..
+drwxr-xr-x  3 root root 4096 Oct 28  2019 pigpio
+drwxr-xr-x  6 root root 4096 Sep 26  2019 vc
+bot@raspberrypi:~ $ ls -la /mnt/old-pi/usr/local/
+total 44
+drwxr-xr-x 11 root root 4096 Oct 28  2019 .
+drwxr-xr-x 10 root root 4096 Sep 26  2019 ..
+drwxr-xr-x  2 root root 4096 Oct 28  2019 bin
+drwxr-xr-x  2 root root 4096 Sep 26  2019 etc
+drwxr-xr-x  2 root root 4096 Sep 26  2019 games
+drwxr-xr-x  3 root root 4096 Oct 28  2019 include
+drwxr-xr-x  4 root root 4096 Oct 28  2019 lib
+lrwxrwxrwx  1 root root    9 Sep 26  2019 man -> share/man
+drwxrwxr-x  8 bot  bot  4096 Oct 28  2019 qt5pi
+drwxr-xr-x  2 root root 4096 Sep 26  2019 sbin
+drwxr-xr-x  5 root root 4096 Oct 28  2019 share
+drwxr-xr-x  2 root root 4096 Sep 26  2019 src
+bot@raspberrypi:~ $
